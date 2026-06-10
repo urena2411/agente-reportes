@@ -1,0 +1,7 @@
+anthropic
+gspread
+pandas
+streamlit
+python-dotenv
+plotly
+google-auth
