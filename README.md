@@ -13,6 +13,8 @@ Este agente lo hace en segundos, con datos siempre actualizados directamente des
 - Agencias de marketing que reportan resultados a clientes semanalmente
 - Equipos internos que necesitan visibilidad de campañas en tiempo real
 - Freelancers que ofrecen servicios de automatización de reportes
+  
+🚀 Ver app en vivo: https://agente-reportes-drsp4lyxpbo6jpzvyclekq.streamlit.app/
 
 ## Stack tecnológico
 | Herramienta | Versión | Rol |
